@@ -12,7 +12,7 @@ Elements are generally separated by whitespace. Whitespace is not otherwise sign
 
 The delimiters `{ } ( ) [ ]` need not be separated from adjacent elements by whitespace.
 
-## Built in elements
+## Built-in elements
 
 ### nil
 
@@ -100,5 +100,18 @@ Note that keys and values can be of any types. The use of commas above is option
 
 A set is a collection of unique values. Sets are represented by zero or more elements enclosed in curly braces preceded by `#` `#{}`. Note that sets can be heterogeneous.
 
-#{a b 42 [1 2 3]}
+    #{a b [1 2 3]}
 
+## Tagged elements
+
+**edn** supports extensibility through a simple mechanism. Symbols prefixed by `#` are designated as **_tags_**. A tag indicates the semantic interpretation of _the following element_. It is envisioned that a reader implementation will allow clients to register handlers for specific tags. Upon encountering a tag, the reader will first read the next element, then pass the result to the corresponding handler for further interpretation, and the result of the handler will be the data item yielded by the tag + tagged element. This will bottom out on elements either understood or built-in. 
+
+Thus you can build new distinct readable elements out of (and only out of) other readable elements.
+
+The semantics of a tag, and the form and interpretation of the tagged element are defined by the steward of the tag.
+
+If a reader encounters a tag for which no handler is registered, the implementation can either report an error, call a designated 'unknown element' handler, or create a well-known generic representation that contains both the tag and the tagged element, as it sees fit.
+
+### Rules for tags
+
+Tag symbols without a prefix are reserved by **edn**.
