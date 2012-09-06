@@ -26,7 +26,7 @@ The symbols `true` and `false` should be mapped to booleans.
 
 ### strings
 
-Strings are enclosed in `"double quotes"`. May span multiple lines. Standard C/Java escape characters `(\t \r \n)` are supported.
+Strings are enclosed in `"double quotes"`. May span multiple lines. Standard C/Java escape characters `\t \r \n` are supported.
 
 ### characters
 
