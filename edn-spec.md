@@ -32,7 +32,7 @@ Symbols begin with a non-numeric character and can contain alphanumeric characte
 
 `/` has special meaning in symbols. It can be used once only in the middle of a symbol to separate the _prefix_ (often a namespace) from the _name_, e.g. `my-namespace/foo`. `/` by itself is a legal symbol.
 
-* keywords
+### keywords
 
 Keywords are identifiers that typically designate themselves. They are akin to enumeration values. Keywords follow the rules of symbols, except they can (and must) begin with a colon, e.g. `:fred` or `:my/fred`. If the target does not have a keyword type distinct from a symbol type, the same type can be used without conflict, since the mandatory leading `:` of keywords is disallowed for symbols..
 
