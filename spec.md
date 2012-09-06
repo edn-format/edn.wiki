@@ -92,7 +92,7 @@ A vector is a sequence of values that supports random access. Vectors are repres
 
 ### maps
 
-A map is a collection of associations between keys and values. Maps are represented by zero or more key and value pairs enclosed in curly braces `{}`.
+A map is a collection of associations between keys and values. Maps are represented by zero or more key and value pairs enclosed in curly braces `{}`. No semantics should be associated with the order in which the pairs appear.
 
     {:a 1, "foo" :bar, [1 2 3] four}
 
