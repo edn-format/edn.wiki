@@ -44,7 +44,7 @@ Keywords are identifiers that typically designate themselves. They are semantica
 
 ### integers
 
-Integers consist of the digits `0` - `9`, optionally prefixed by `-` to indicate a negative number. An integer can have a trailing `N` to indicate that arbitrary precision is desired.
+Integers consist of the digits `0` - `9`, optionally prefixed by `-` to indicate a negative number. An integer can have the suffix `N` to indicate that arbitrary precision is desired.
 
 ### floating point numbers
 
