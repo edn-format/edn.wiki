@@ -6,7 +6,13 @@ Currently this specification is casual, as we gather feedback from implementors.
 
 **edn** supports a rich set of built-in types, and the definition of extension types in terms of the others.
 
-## Built in types
+## General considerations
+
+Elements are generally separated by whitespace. Whitespace is not otherwise significant, nor need redundant whitespace be preserved during transmissions. Commas `,` are also considered whitespace, other than within strings.
+
+The delimiters `{ } ( ) [ ]` need not be separated from adjacent elements by whitespace.
+
+## Built in elements
 
 ### nil
 
@@ -68,10 +74,31 @@ Integers consist of the digits `0` - `9`, optionally prefixed by `-` to indicate
       E+
       E-
 
-### lists
-Semantically, a sequence of values. 
-* vectors
-* maps
-* sets 
+In addition, a floating-point number may have the suffix `M` to indicate that exact precision is desired.
 
+### lists
+
+A list is a sequence of values. Lists are represented by zero or more elements enclosed in parentheses `()`. Note that lists can be heterogeneous.
+ 
+    (a b 42)
+
+### vectors
+
+A vector is a sequence of values that supports random access. Vectors are represented by zero or more elements enclosed in square brackets `[]`. Note that vectors can be heterogeneous.
+
+    [a b 42]
+
+### maps
+
+A map is a collection of associations between keys and values. Maps are represented by zero or more key and value pairs enclosed in curly braces `{}`.
+
+    {:a 1, "foo" :bar, [1 2 3] four}
+
+Note that keys and values can be of any types. The use of commas above is optional, as they are parsed as whitespace.
+
+### sets
+
+A set is a collection of unique values. Sets are represented by zero or more elements enclosed in curly braces preceded by `#` `#{}`. Note that sets can be heterogeneous.
+
+#{a b 42 [1 2 3]}
 
