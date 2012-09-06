@@ -106,12 +106,31 @@ A set is a collection of unique values. Sets are represented by zero or more ele
 
 **edn** supports extensibility through a simple mechanism. Symbols prefixed by `#` are designated as **_tags_**. A tag indicates the semantic interpretation of _the following element_. It is envisioned that a reader implementation will allow clients to register handlers for specific tags. Upon encountering a tag, the reader will first read the next element, then pass the result to the corresponding handler for further interpretation, and the result of the handler will be the data item yielded by the tag + tagged element. This will bottom out on elements either understood or built-in. 
 
-Thus you can build new distinct readable elements out of (and only out of) other readable elements.
+Thus you can build new distinct readable elements out of (and only out of) other readable elements, keeping extenders and extension consumers out of the text business.
 
-The semantics of a tag, and the form and interpretation of the tagged element are defined by the steward of the tag.
+The semantics of a tag, and the type and interpretation of the tagged element are defined by the steward of the tag.
+
+    #myapp/Person {:first "Fred" :last "Mertz"}
 
 If a reader encounters a tag for which no handler is registered, the implementation can either report an error, call a designated 'unknown element' handler, or create a well-known generic representation that contains both the tag and the tagged element, as it sees fit.
 
 ### Rules for tags
 
-Tag symbols without a prefix are reserved by **edn**.
+Tag symbols without a prefix are reserved by **edn** for built-ins defined using the tag system. 
+
+User tags _**must**_ contain a prefix component, which must be owned by the user (e.g. trademark or domain) or known unique in the communication context.
+
+A tag _may_ specify more than one format for the tagged element, e.g. both a string and a vector representation.
+
+## Built-in tagged elements
+
+### #inst "rfc-3339-format"
+
+An instant in time. The tagged element is a string in [RFC-3339](http://www.ietf.org/rfc/rfc3339.txt) format, with the additional enhancement that any component on the right-hand side may be elided, and will default to 0 (1 for month/day).
+
+`#inst "1985-04-12T23:20:50.52Z"` or `#inst "1985-04-12"` (midnight UTC)
+
+### #uuid "f81d4fae-7dec-11d0-a765-00a0c91e6bf6"
+
+A [UUID](http://en.wikipedia.org/wiki/Universally_unique_identifier). The tagged element is a canonical UUID string representation.
+
