@@ -4,7 +4,7 @@
 
 Currently this specification is casual, as we gather feedback from implementors. A more rigorous e.g. BNF will follow.
 
-**edn** supports a rich set of built-in types, and the definition of extension types in terms of the others.
+**edn** supports a rich set of built-in elements, and the definition of extension elements in terms of the others.
 
 ## General considerations
 
@@ -96,7 +96,7 @@ A map is a collection of associations between keys and values. Maps are represen
 
     {:a 1, "foo" :bar, [1 2 3] four}
 
-Note that keys and values can be of any types. The use of commas above is optional, as they are parsed as whitespace.
+Note that keys and values can be elements of any type. The use of commas above is optional, as they are parsed as whitespace.
 
 ### sets
 
