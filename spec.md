@@ -36,8 +36,9 @@ Symbols begin with a non-numeric character and can contain alphanumeric characte
 
 Keywords are identifiers that typically designate themselves. They are akin to enumeration values. Keywords follow the rules of symbols, except they can (and must) begin with a colon, e.g. `:fred` or `:my/fred`. If the target does not have a keyword type distinct from a symbol type, the same type can be used without conflict, since the mandatory leading `:` of keywords is disallowed for symbols..
 
-* integers
+### integers
 
+Integers consist of the characters `0` - `9`, optionally prefixed by `-` to indicate a negative number.
 
 * ratios (of integers)
 * floating point numbers
