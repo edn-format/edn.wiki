@@ -12,6 +12,8 @@ Elements are generally separated by whitespace. Whitespace is not otherwise sign
 
 The delimiters `{ } ( ) [ ]` need not be separated from adjacent elements by whitespace.
 
+There is no enclosing element at the top level. Thus **edn** is suitable for streaming and interactive applications.
+
 ## Built-in elements
 
 ### nil
