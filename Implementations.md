@@ -3,7 +3,6 @@
   * [crnixon/edn-ruby](https://github.com/crnixon/edn-ruby)
   * [brandonbloom/libclj-ruby](https://github.com/brandonbloom/libclj-ruby)
   * [meh/ruby-clj](https://github.com/meh/ruby-clj)
-  * [fogus/clj.rb](https://github.com/fogus/clj.rb) (no plans to complete, anyone want?)
 * Python: 
   * [sunng87/pyclj](https://github.com/sunng87/pyclj) 
   * [agentultra/pyedn](https://github.com/agentultra/pyedn)
