@@ -1,3 +1,3 @@
 Welcome to the edn wiki!
 
-* [Implementations](Implementations)
+* [Implementations](wiki/Implementations)
