@@ -1,6 +1,6 @@
 * C: [brandonbloom/libclj](https://github.com/brandonbloom/libclj)
 * Ruby: 
-  * [crnixon/edn-ruby](https://github.com/crnixon/edn-ruby)
+  * [relevance/edn-ruby](https://github.com/relevance/edn-ruby)
   * [brandonbloom/libclj-ruby](https://github.com/brandonbloom/libclj-ruby)
   * [meh/ruby-clj](https://github.com/meh/ruby-clj)
 * Python: 
