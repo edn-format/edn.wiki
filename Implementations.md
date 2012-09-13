@@ -9,3 +9,4 @@
 * Amotoen: [potentially-done peg grammar](https://github.com/richard-lyman/amotoen/wiki/edn)
 * javascript: [shaunxcode/jsedn](https://github.com/shaunxcode/jsedn)
 * Erlang: [seancribbs/edn-erlang](https://github.com/seancribbs/edn-erlang)
+* Haskell: [http://hackage.haskell.org/package/hedn](http://hackage.haskell.org/package/hedn)
