@@ -6,6 +6,6 @@
 * Python: 
   * [sunng87/pyclj](https://github.com/sunng87/pyclj) 
   * [agentultra/pyedn](https://github.com/agentultra/pyedn)
-* Amotoen: [partial peg grammar](https://github.com/richard-lyman/amotoen/wiki/edn)
+* Amotoen: [potentially-done peg grammar](https://github.com/richard-lyman/amotoen/wiki/edn)
 * javascript: [shaunxcode/jsedn](https://github.com/shaunxcode/jsedn)
 * Erlang: [seancribbs/edn-erlang](https://github.com/seancribbs/edn-erlang)
