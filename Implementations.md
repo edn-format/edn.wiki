@@ -7,6 +7,8 @@
   * [sunng87/pyclj](https://github.com/sunng87/pyclj) 
   * [agentultra/pyedn](https://github.com/agentultra/pyedn)
 * Amotoen: [potentially-done peg grammar](https://github.com/richard-lyman/amotoen/wiki/edn)
-* javascript: [shaunxcode/jsedn](https://github.com/shaunxcode/jsedn)
+* javascript:
+  * [shaunxcode/jsedn](https://github.com/shaunxcode/jsedn)
+  * [meh/clj.js](https://github.com/meh/clj.js)
 * Erlang: [seancribbs/edn-erlang](https://github.com/seancribbs/edn-erlang)
 * Haskell: [http://hackage.haskell.org/package/hedn](http://hackage.haskell.org/package/hedn)
