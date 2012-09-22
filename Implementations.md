@@ -6,6 +6,7 @@
 * Python: 
   * [sunng87/pyclj](https://github.com/sunng87/pyclj) 
   * [agentultra/pyedn](https://github.com/agentultra/pyedn)
+  * [gns24/pydatomic](https://github.com/gns24/pydatomic)
 * Amotoen: [potentially-done peg grammar](https://github.com/richard-lyman/amotoen/wiki/edn)
 * javascript:
   * [shaunxcode/jsedn](https://github.com/shaunxcode/jsedn)
