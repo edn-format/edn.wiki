@@ -13,3 +13,4 @@
   * [meh/clj.js](https://github.com/meh/clj.js)
 * Erlang: [seancribbs/edn-erlang](https://github.com/seancribbs/edn-erlang)
 * Haskell: [http://hackage.haskell.org/package/hedn](http://hackage.haskell.org/package/hedn)
+* Java: [bpsm/edn-java](https://github.com/bpsm/edn-java)
