@@ -1,4 +1,5 @@
 * C: [brandonbloom/libclj](https://github.com/brandonbloom/libclj)
+* Clojure: [fogus/ring-edn](https://github.com/fogus/ring-edn)
 * Ruby: 
   * [relevance/edn-ruby](https://github.com/relevance/edn-ruby)
   * [brandonbloom/libclj-ruby](https://github.com/brandonbloom/libclj-ruby)
