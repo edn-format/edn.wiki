@@ -17,6 +17,7 @@ If your implementation meets these guidelines, please feel free to recommend it.
   * [brandonbloom/libclj-ruby](https://github.com/brandonbloom/libclj-ruby)
   * [meh/ruby-clj](https://github.com/meh/ruby-clj)
 * Python: 
+  * [swaroopch/edn_format](https://github.com/swaroopch/edn_format)
   * [sunng87/pyclj](https://github.com/sunng87/pyclj) 
   * [agentultra/pyedn](https://github.com/agentultra/pyedn)
   * [gns24/pydatomic](https://github.com/gns24/pydatomic)
