@@ -9,6 +9,7 @@ If your implementation meets these guidelines, please feel free to recommend it.
 * Clojure: [fogus/ring-edn](https://github.com/fogus/ring-edn)
 * Ruby: [relevance/edn-ruby](https://github.com/relevance/edn-ruby)
 * Javascript: [shaunxcode/jsedn](https://github.com/shaunxcode/jsedn)
+* Java: [bpsm/edn-java](http://edn-java.bpsm.us/)
 
 ## Other Implementations
 
@@ -26,4 +27,3 @@ If your implementation meets these guidelines, please feel free to recommend it.
   * [meh/clj.js](https://github.com/meh/clj.js)
 * Erlang: [seancribbs/edn-erlang](https://github.com/seancribbs/edn-erlang)
 * Haskell: [http://hackage.haskell.org/package/hedn](http://hackage.haskell.org/package/hedn)
-* Java: [bpsm/edn-java](https://github.com/bpsm/edn-java)
