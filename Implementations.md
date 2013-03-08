@@ -6,7 +6,9 @@ To be recommended, a implementation MUST parse any valid EDN and follow EDN spec
 
 If your implementation meets these guidelines, please feel free to recommend it.
 
-* Clojure: [fogus/ring-edn](https://github.com/fogus/ring-edn)
+* Clojure:
+  * [fogus/ring-edn](https://github.com/fogus/ring-edn)
+  * [clojure/tools.reader](https://github.com/clojure/tools.reader)
 * Ruby: [relevance/edn-ruby](https://github.com/relevance/edn-ruby)
 * Javascript: [shaunxcode/jsedn](https://github.com/shaunxcode/jsedn)
 * Java: [bpsm/edn-java](http://edn-java.bpsm.us/)
