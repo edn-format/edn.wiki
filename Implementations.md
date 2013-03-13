@@ -12,6 +12,7 @@ If your implementation meets these guidelines, please feel free to recommend it.
 * Ruby: [relevance/edn-ruby](https://github.com/relevance/edn-ruby)
 * Javascript: [shaunxcode/jsedn](https://github.com/shaunxcode/jsedn)
 * Java: [bpsm/edn-java](http://edn-java.bpsm.us/)
+* CLR: [edn-format/edn-dot-net](https://github.com/edn-format/edn-dot-net)
 
 ## Other Implementations
 
