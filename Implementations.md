@@ -30,3 +30,4 @@ If your implementation meets these guidelines, please feel free to recommend it.
   * [meh/clj.js](https://github.com/meh/clj.js)
 * Erlang: [seancribbs/edn-erlang](https://github.com/seancribbs/edn-erlang)
 * Haskell: [http://hackage.haskell.org/package/hedn](http://hackage.haskell.org/package/hedn)
+* PHP: [igorw/edn](https://github.com/igorw/edn)
