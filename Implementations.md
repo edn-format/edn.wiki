@@ -23,7 +23,6 @@ If your implementation meets these guidelines, please feel free to recommend it.
 * Python: 
   * [swaroopch/edn_format](https://github.com/swaroopch/edn_format)
   * [sunng87/pyclj](https://github.com/sunng87/pyclj) 
-  * [agentultra/pyedn](https://github.com/agentultra/pyedn)
   * [gns24/pydatomic](https://github.com/gns24/pydatomic)
 * Amotoen: [potentially-done peg grammar](https://github.com/richard-lyman/amotoen/wiki/edn)
 * Javascript:
