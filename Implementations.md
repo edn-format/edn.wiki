@@ -10,6 +10,7 @@ If your implementation meets these guidelines, please feel free to recommend it.
   * [fogus/ring-edn](https://github.com/fogus/ring-edn)
   * [clojure/tools.reader](https://github.com/clojure/tools.reader)
 * Ruby: [relevance/edn-ruby](https://github.com/relevance/edn-ruby)
+* C++: [shaunxcode/edn-cpp](https://github.com/shaunxcode/edn-cpp)
 * Javascript: [shaunxcode/jsedn](https://github.com/shaunxcode/jsedn)
 * Java: [bpsm/edn-java](https://github.com/bpsm/edn-java)
 * CLR: [edn-format/edn-dot-net](https://github.com/edn-format/edn-dot-net)
