@@ -14,6 +14,7 @@ If your implementation meets these guidelines, please feel free to recommend it.
 * Javascript: [shaunxcode/jsedn](https://github.com/shaunxcode/jsedn)
 * Java: [bpsm/edn-java](https://github.com/bpsm/edn-java)
 * CLR: [edn-format/edn-dot-net](https://github.com/edn-format/edn-dot-net)
+* ObjC: [scramjet/mpedn](https://github.com/scramjet/mpedn)
 
 ## Other Implementations
 
