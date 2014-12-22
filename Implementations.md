@@ -36,4 +36,4 @@ If your implementation meets these guidelines, please feel free to recommend it.
 * PHP: [igorw/edn](https://github.com/igorw/edn)
 * Scala:
   *[edn-scala](https://github.com/martintrojer/edn-scala)
-  *[scaledn](https://github.com/mandubian/scaledn) parser (/validator/serializer from/to Scala + heterogenous typed structures (Hlist, caseclasses, tuples) + macros
+  *[scaledn](https://github.com/mandubian/scaledn) parser (runtime+compiletime) & validator & serializer from/to Scala + heterogenous typed structures (Hlist, caseclasses, tuples) + macros
