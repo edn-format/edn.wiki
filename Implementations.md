@@ -12,7 +12,9 @@ If your implementation meets these guidelines, please feel free to recommend it.
 * Ruby: [relevance/edn-ruby](https://github.com/relevance/edn-ruby)
 * Go: [go-edn/edn](https://github.com/go-edn/edn)
 * C++: [shaunxcode/edn-cpp](https://github.com/shaunxcode/edn-cpp)
-* Javascript: [shaunxcode/jsedn](https://github.com/shaunxcode/jsedn)
+* Javascript: 
+  * [shaunxcode/jsedn](https://github.com/shaunxcode/jsedn)
+  * [jkroso/edn-js](https://github.com/jkroso/edn-js)
 * Java: [bpsm/edn-java](https://github.com/bpsm/edn-java)
 * CLR: [edn-format/edn-dot-net](https://github.com/edn-format/edn-dot-net)
 * ObjC: 
