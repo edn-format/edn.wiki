@@ -23,9 +23,7 @@ If your implementation meets these guidelines, please feel free to recommend it.
 ## Other Implementations
 
 * C: [brandonbloom/libclj](https://github.com/brandonbloom/libclj)
-* Ruby: 
-  * [relevance/edn-ruby](https://github.com/relevance/edn-ruby)
-  * [meh/ruby-clj](https://github.com/meh/ruby-clj)
+* Ruby: [meh/ruby-clj](https://github.com/meh/ruby-clj)
 * Python: 
   * [swaroopch/edn_format](https://github.com/swaroopch/edn_format)
   * [sunng87/pyclj](https://github.com/sunng87/pyclj) 
