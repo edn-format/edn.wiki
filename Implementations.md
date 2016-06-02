@@ -25,7 +25,7 @@ If your implementation meets these guidelines, please feel free to recommend it.
 * Ruby: [meh/ruby-clj](https://github.com/meh/ruby-clj)
 * Python: 
   * [swaroopch/edn_format](https://github.com/swaroopch/edn_format)
-  * [sunng87/pyclj](https://github.com/sunng87/pyclj) 
+  * [sunng87/pyclj](https://github.com/sunng87/pyclj) (only for Python 2)
   * [gns24/pydatomic](https://github.com/gns24/pydatomic)
 * Amotoen: [potentially-done peg grammar](https://github.com/richard-lyman/amotoen/wiki/edn)
 * Javascript: [meh/clj.js](https://github.com/meh/clj.js)
