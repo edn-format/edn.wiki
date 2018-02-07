@@ -37,3 +37,4 @@ If your implementation meets these guidelines, please feel free to recommend it.
   * [edn-scala](https://github.com/martintrojer/edn-scala)
   * [scaledn](https://github.com/mandubian/scaledn) parser (runtime+compiletime) & validator & serializer from/to Scala + heterogenous typed structures (Hlist, caseclasses, tuples) + macros
 * Rust: [utkarshkukreti/edn.rs](https://github.com/utkarshkukreti/edn.rs)
+* Elm: [robx/elm-edn](http://package.elm-lang.org/packages/robx/elm-edn/latest) ([github](https://github.com/robx/elm-edn))
