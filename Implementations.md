@@ -38,4 +38,4 @@ If your implementation meets these guidelines, please feel free to recommend it.
   * [scaledn](https://github.com/mandubian/scaledn) parser (runtime+compiletime) & validator & serializer from/to Scala + heterogenous typed structures (Hlist, caseclasses, tuples) + macros
 * Rust: [utkarshkukreti/edn.rs](https://github.com/utkarshkukreti/edn.rs)
 * Elm: [robx/elm-edn](http://package.elm-lang.org/packages/robx/elm-edn/latest) ([github](https://github.com/robx/elm-edn))
-* Common Lisp (read-only, doesn't support emitting EDN): [cl-edn](https://github.com/fiddlerwoaroof/cl-edn)
+* Common Lisp (read-only, doesn't support emitting EDN): [fiddlerwoaroof/cl-edn](https://github.com/fiddlerwoaroof/cl-edn)
