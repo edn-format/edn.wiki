@@ -18,13 +18,14 @@ If your implementation meets these guidelines, please feel free to recommend it.
 * ObjC: 
   * [scramjet/mpedn](https://github.com/scramjet/mpedn)
   * [benmosher/edn-objc](https://github.com/benmosher/edn-objc)
+* Python: 
+  * [swaroopch/edn_format](https://github.com/swaroopch/edn_format)
 
 ## Other Implementations
 
 * C: [brandonbloom/libclj](https://github.com/brandonbloom/libclj)
 * Ruby: [meh/ruby-clj](https://github.com/meh/ruby-clj)
-* Python: 
-  * [swaroopch/edn_format](https://github.com/swaroopch/edn_format)
+* Python:
   * [sunng87/pyclj](https://github.com/sunng87/pyclj) (only for Python 2)
   * [gns24/pydatomic](https://github.com/gns24/pydatomic)
 * Amotoen: [potentially-done peg grammar](https://github.com/richard-lyman/amotoen/wiki/edn)
