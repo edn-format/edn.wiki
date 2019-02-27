@@ -41,3 +41,4 @@ If your implementation meets these guidelines, please feel free to recommend it.
 * Rust: [utkarshkukreti/edn.rs](https://github.com/utkarshkukreti/edn.rs)
 * Elm: [robx/elm-edn](http://package.elm-lang.org/packages/robx/elm-edn/latest) ([github](https://github.com/robx/elm-edn))
 * Common Lisp (read-only, doesn't support emitting EDN): [fiddlerwoaroof/cl-edn](https://github.com/fiddlerwoaroof/cl-edn)
+* Emacs Lisp [expez/edn.el](https://github.com/expez/edn.el/blob/master/README.md)
