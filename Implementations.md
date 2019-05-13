@@ -32,7 +32,9 @@ If your implementation meets these guidelines, please feel free to recommend it.
 * Amotoen: [potentially-done peg grammar](https://github.com/richard-lyman/amotoen/wiki/edn)
 * Javascript: [jsedn](https://github.com/shaunxcode/jsedn)
 * Chicken Scheme: [zilti/edn](https://bitbucket.org/zilti/edn)
-* Erlang: [seancribbs/edn-erlang](https://github.com/seancribbs/edn-erlang)
+* Erlang:
+  * [marianoguerra/erldn](https://github.com/marianoguerra/erldn)
+  * [seancribbs/edn-erlang](https://github.com/seancribbs/edn-erlang)
 * Haskell: [http://hackage.haskell.org/package/hedn](http://hackage.haskell.org/package/hedn)
 * PHP: [igorw/edn](https://github.com/igorw/edn)
 * Scala:
