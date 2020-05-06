@@ -33,6 +33,7 @@ If your implementation meets these guidelines, please feel free to recommend it.
 * Amotoen: [potentially-done peg grammar](https://github.com/richard-lyman/amotoen/wiki/edn)
 * Javascript: [jsedn](https://github.com/shaunxcode/jsedn)
 * Chicken Scheme: [zilti/edn](https://bitbucket.org/zilti/edn)
+* Chibi Scheme: [edw/scheme-edn](https://github.com/edw/scheme-edn)
 * Erlang:
   * [marianoguerra/erldn](https://github.com/marianoguerra/erldn)
   * [seancribbs/edn-erlang](https://github.com/seancribbs/edn-erlang)
