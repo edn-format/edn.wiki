@@ -32,7 +32,7 @@ If your implementation meets these guidelines, please feel free to recommend it.
   * [gns24/pydatomic](https://github.com/gns24/pydatomic)
 * Amotoen: [potentially-done peg grammar](https://github.com/richard-lyman/amotoen/wiki/edn)
 * Javascript: [jsedn](https://github.com/shaunxcode/jsedn)
-* Chicken Scheme: [zilti/edn](https://bitbucket.org/zilti/edn)
+* Chicken Scheme: [zilti/edn](https://gitea.lyrion.ch/zilti/edn)
 * Chibi Scheme (reader only): [edw/scheme-edn](https://github.com/edw/scheme-edn)
 * Erlang:
   * [marianoguerra/erldn](https://github.com/marianoguerra/erldn)
